@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #061c6b;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 800px;
+    background: #033860;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.input-box {
+    display: flex;
+    margin-bottom: 20px;
+    color: rgb(114, 137, 228);
+}
+
+#quoteInput {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    background-color: rgb(200, 208, 236);
+}
+
+#addBtn {
+    padding: 10px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    background-color: rgb(200, 208, 236);
+}
+
+#quoteList {
+    list-style: none;
+    padding: 0;
+}
+
+#quoteList li {
+    background: #21a3d3;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 4px solid #087CA7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background: rgb(206, 5, 5);
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}
